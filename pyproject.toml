@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bulletmaxx"
+version = "0.1.0"
+description = "MCP server that measures resume bullet text width for pixel-perfect fitting"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp",
+    "fonttools",
+]
+
+[project.scripts]
+bulletmaxx = "bulletmaxx.server:main"
